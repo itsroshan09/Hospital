@@ -1,0 +1,532 @@
+/* Reset some default styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: white;
+    background-size: 400% 400%; /* Increase the size for a smoother gradient */
+    animation: gradientAnimation 15s ease infinite; /* Add an animation for a subtle movement */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensure the body takes at least the full viewport height */
+    margin: 0;
+}
+
+/* Keyframe animation for the linear gradient background */
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+/* Header styling with linear gradient */
+header {
+   
+    padding: 20px;
+    text-align: center;
+    color: #ecf0f1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position:sticky;
+    width:100%;
+}
+
+/* Footer styling with linear gradient */
+footer {
+    background: linear-gradient(to right, #3498db, #2c3e50);
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+   
+    bottom: 0;
+    width: 100%;
+}
+
+/* Navigation styling */
+nav {
+    background:linear-gradient(to right, #3498db, #2c3e50);
+    padding: 10px;
+    text-align: center;
+    border-radius: 17px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin: 0 10px;
+    font-weight: bold;
+    
+}
+nav a:hover{
+    background-color: white;
+    border-radius: 10px;
+    color: blue;
+}
+
+/* Slideshow styling */
+.slideshow-container {
+    max-width: 99%;
+    position: relative;
+    margin-top:40px;
+  
+
+}
+
+.mySlides {
+    display: none;
+    width: 80%;
+    align-items: center;
+    margin-left: 10%;
+}
+
+img {
+    width: 100%;
+}
+
+/* Card container styling */
+.card-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+    text-align: center;
+    
+    
+}
+.card {
+    width: 26%;
+    
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out; 
+    border:rgb(202, 239, 248) 2px solid;
+    padding: 15px;
+    
+}
+
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.logo-container img {
+    width: 50px; /* Adjust the width as needed */
+    height: auto;
+    margin-right: 10px; /* Adjust the margin as needed */
+}
+
+#sitename{
+
+    margin-left: -240%;
+}
+.button {
+    background-color: #3498db;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.button:hover {
+    background-color: #2980b9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+p{
+    text-align: justify;
+}
+/* Style for the About Us section */
+/* Style for the About Us section */
+#about {
+    background-color: #f9f9f9;
+    padding: 40px;
+    text-align: center;
+}
+
+#about h2 {
+    color: #3498db;
+}
+
+#about p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Style for the Learn More button */
+.learn-more-button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    text-decoration: none;
+    background-color: #3498db;
+    color: #ffffff;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.learn-more-button:hover {
+    background-color: black;
+}
+
+/* Style for the Appointment section */
+#appointment {
+    background: rgb(45, 9, 36);
+  
+    padding: 40px;
+    text-align: center;
+}
+
+#appointment h2 {
+    color: #b3d313; /* Change color for distinction */
+}
+
+#appointment p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: white; /* Change color for distinction */
+}
+
+/* Style for the Make an Appointment button */
+.make-appointment-button {
+    display: inline-block;
+    padding: 15px 30px;
+    text-decoration: none;
+    background-color: #e74c3c; /* Change color for distinction */
+    color: #ffffff;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.make-appointment-button:hover {
+    background-color: #c0392b; /* Change hover color for distinction */
+}
+/* Additional styling for the Appointment section */
+#appointment .appointment-info {
+    margin-top: 20px;
+}
+.appointment-section{
+    background-image: url(/images/wall.jpg);
+}
+
+#appointment .appointment-info p {
+    font-size: 14px;
+    color: white;
+}
+
+#appointment .make-appointment-button {
+    margin-top: 30px;
+}
+
+/* Apply styles to all anchor elements */
+a {
+    text-decoration: none;
+    color: #3498db; /* Default link color */
+    transition: color 0.3s ease; /* Smooth color transition */
+}
+
+/* Change link color on hover */
+a:hover {
+    color: #2980b9; /* Link color on hover */
+}
+
+/* Style for footer links */
+.footer-top a {
+    color: #555; /* Footer link color */
+    transition: color 0.3s ease; /* Smooth color transition */
+}
+
+/* Change footer link color on hover */
+.footer-top a:hover {
+    color: #333; /* Footer link color on hover */
+}
+/* Add these styles to your existing style.css */
+
+/* Doctors section styling */
+.doctors-section {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Doctor card container styling */
+.doctor-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+/* Doctor card styling */
+.doctor-card {
+    width: 300px;
+    margin: 20px;
+    padding: 15px;
+    border: 1px solid #2f6deb;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(55, 105, 214, 0.5);
+    transition: transform 0.3s ease-in-out;
+}
+
+.doctor-card:hover {
+    transform: scale(1.05);
+}
+
+/* Doctor image styling */
+.doctor-image {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* Additional styles for doctor card content */
+.doctor-card h3 {
+    color: #333;
+    font-size: 1.5em;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.doctor-card p {
+    color: #555;
+    font-size: 1em;
+    line-height: 1.5;
+    font-weight: bold;
+}
+/* Add these styles to your existing CSS file or create a new one */
+
+/* Appointment form styling */
+.appointment-form {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    
+    opacity: 0.9;
+    
+    border: 1px solid black ;
+    color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    font-family:'Times New Roman', Times, serif /* Replace 'Roboto' with your preferred professional font */
+}
+
+.appointment-form label {
+    flex-basis: 48%;
+    margin-bottom: 8px;
+    font-size: 22px;
+    color: #060000;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea {
+    flex-basis: 48%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    background-color:#e9e9e9;
+    color: #060000;
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+.appointment-form select {
+    appearance: none; /* Remove default dropdown arrow */
+}
+
+.appointment-form textarea {
+    resize: vertical; /* Allow vertical resizing of textarea */
+}
+
+.appointment-form button {
+    margin: 20px auto; /* Adjust the margin as needed */
+    display: block;
+    background-color: green;
+    color: #fff;
+    padding: 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+.appointment-form button:hover {
+    background-color: rgb(9, 48, 9); /* Darken the color on hover */
+}
+
+option{
+    color:black;
+}
+/* About Page Styling */
+.about-section {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-image: url('/hms/images/about.webp'); 
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-section h2 {
+    color: #3498db;
+}
+
+.about-section p {
+    line-height: 1.6;
+}
+
+/* Achievement Cards Styling */
+.achievement-cards {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.achievement-card {
+    flex-basis: 45%;
+    padding: 15px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.achievement-card h4 {
+    color: #e74c3c;
+}
+
+/* Image Gallery Styling */
+.image-gallery {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.image-gallery img {
+    width: 100%;
+    max-width: 200px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+/* Review Cards Styling */
+.review-cards {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.review-card {
+    flex-basis: 45%;
+    padding: 15px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.review-card p {
+    margin-bottom: 10px;
+}
+
+.review-card span {
+    font-weight: bold;
+    color: #3498db;
+}
+
+iframe{
+    border: #333;
+    box-shadow: #555;
+}
+
+/* Style for the Contact Us section */
+.contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+/* Style for the Address Information */
+.contact-section h2, .contact-section h4 {
+    text-align: center;
+    color:black;
+}
+
+/* Style for the Map Container */
+.map-container {
+    width: 50%;
+    margin: 20px;
+}
+
+/* Style for the Message Form */
+.message-form {
+    width: 50%;
+    margin: 20px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    background-image: url('/hms/images/contact.jpg'); 
+}
+
+/* Style for the form labels */
+.message-form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color:white;
+}
+
+/* Style for the form input fields and textarea */
+.message-form input,
+.message-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Style for the form submit button */
+.message-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Style for the form submit button on hover */
+.message-form button:hover {
+    background-color: green;
+}
